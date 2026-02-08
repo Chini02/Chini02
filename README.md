@@ -41,5 +41,5 @@ I'm a student in **Embedded Systems**, bridging the gap between hardware and sof
 
 ---
 
-### 🐍 Contribution Snake
-![Snake animation](https://github.com/Chini02/Chini02/blob/output/github-contribution-grid-snake.svg)
+### 🏆 Featured Projects
+*Check out my top repositories below!* 👇
